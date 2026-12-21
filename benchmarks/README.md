@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # Benchmarks
 
 This directory used to contain vLLM's benchmark scripts and utilities for performance testing and evaluation.

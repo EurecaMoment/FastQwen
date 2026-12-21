@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # LLM Smoke Test
 
 Start headless `vllm`:

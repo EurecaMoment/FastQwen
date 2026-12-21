@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 <!-- markdownlint-disable MD001 MD041 -->
 <p align="center">
   <picture>
@@ -109,3 +111,7 @@ If you use vLLM for your research, please cite our [paper](https://arxiv.org/abs
 ## Media Kit
 
 - If you wish to use vLLM's logo, please refer to [our media kit repo](https://github.com/vllm-project/media-kit)
+
+## Deployment profiles
+
+This fork retains the upstream vLLM documentation and adds a Qwen3.8-Flash-Next BF16 serving profile for four NVIDIA A100 GPUs. See the [deployment guide](deploy/g3006/README.md) for exact runtime, context, host-memory and CUDA compatibility requirements. Other vLLM hardware support follows the corresponding upstream installation instructions.

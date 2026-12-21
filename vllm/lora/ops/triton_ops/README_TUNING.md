@@ -1,3 +1,5 @@
+[Chinese translation](README_TUNING_zh.md)
+
 # Multi-LoRA Tuning
 
 **Note**: The LoRA configuration folder should be specified by exporting `VLLM_TUNED_CONFIG_FOLDER=/path/to/configs`.

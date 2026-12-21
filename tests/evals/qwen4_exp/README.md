@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # Qwen4Exp accuracy evaluation
 
 This suite starts a Qwen3.8-Flash-Next-FP8 OpenAI-compatible server once and

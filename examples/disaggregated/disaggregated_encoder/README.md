@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # Disaggregated Encoder
 
 These example scripts that demonstrate the disaggregated encoder (EPD) features of vLLM.
@@ -65,23 +67,23 @@ this proxy). See
 To enable filesystem encoder disaggregation, add:
 
 ```bash
-# Add to encoder instance: 
+# Add to encoder instance:
 --ec-transfer-config '{
     "ec_connector": "ECExampleConnector",
     "ec_role": "ec_producer",
     "ec_connector_extra_config": {
         "shared_storage_path": "'"$EC_SHARED_STORAGE_PATH"'"
     }
-}' 
+}'
 
-# Add to prefill/prefill+decode instance: 
+# Add to prefill/prefill+decode instance:
 --ec-transfer-config '{
     "ec_connector": "ECExampleConnector",
     "ec_role": "ec_consumer",
     "ec_connector_extra_config": {
         "shared_storage_path": "'"$EC_SHARED_STORAGE_PATH"'"
     }
-}' 
+}'
 ```
 
 `$EC_SHARED_STORAGE_PATH` is the path where the EC connector temporarily stores the cache.
@@ -89,17 +91,17 @@ To enable filesystem encoder disaggregation, add:
 If you enable prefill instance (`--prefill-servers-urls` not disabled), you will need --kv-transfer-config to facilitate the PD disaggregation. Currently, we use the `NixlConnector` for this purpose. Refer to `tests/v1/kv_connector/nixl_integration` for more example codes on PD disaggregation with Nixl.
 
 ```bash
-# Add to prefill instance:    
+# Add to prefill instance:
 --kv-transfer-config '{
     "kv_connector": "NixlConnector",
     "kv_role": "kv_producer"
-}' 
+}'
 
 # Add to decode instance:
 --kv-transfer-config '{
     "kv_connector": "NixlConnector",
     "kv_role": "kv_consumer"
-}' 
+}'
 ```
 
 ## Proxy Instance Flags (`disagg_epd_proxy.py`)

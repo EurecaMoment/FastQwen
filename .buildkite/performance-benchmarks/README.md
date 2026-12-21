@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # vLLM benchmark suite
 
 ## Introduction
@@ -175,6 +177,6 @@ If you do not see the table, please wait till the benchmark finish running.
 The json version of the table (together with the json version of the benchmark) will be also attached to the markdown file.
 The raw benchmarking results (in the format of json files) are in the `Artifacts` tab of the benchmarking.
 
-#### Performance Results Comparison  
+#### Performance Results Comparison
 
 Follow the instructions in [performance results comparison](https://docs.vllm.ai/en/latest/benchmarking/dashboard/#performance-results-comparison) to analyze performance results and the sizing guide.

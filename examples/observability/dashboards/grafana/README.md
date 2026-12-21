@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # Grafana Dashboards for vLLM Monitoring
 
 This directory contains Grafana dashboard configurations (as JSON) designed to monitor

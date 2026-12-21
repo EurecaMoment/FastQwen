@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # gRPC protocol
 
 This directory is the canonical source for vLLM's gRPC schema.

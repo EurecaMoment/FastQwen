@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # Monitoring Dashboards
 
 This directory contains monitoring dashboard configurations for vLLM, providing

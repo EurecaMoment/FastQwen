@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # Chat Smoke Test
 
 Start a fresh headless `vllm` engine:

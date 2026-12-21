@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # Automated vLLM Server Parameter Tuning
 
 This script automates the process of finding the optimal server parameter combination (`max-num-seqs` and `max-num-batched-tokens`) to maximize throughput for a vLLM server. It also supports additional constraints such as E2E latency and prefix cache hit rate.

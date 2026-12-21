@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # Custom Logits Processors
 
 This directory contains examples demonstrating how to use custom logits processors with vLLM's offline inference API. Logits processors allow you to modify the model's output distribution before sampling, enabling controlled generation behaviors like token masking, constrained decoding, and custom sampling strategies.

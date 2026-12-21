@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # CI timing and GPU samples
 
 The pipeline generator activates these helpers for trusted, traced CI commands.

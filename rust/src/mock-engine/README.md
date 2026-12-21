@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # vLLM Mock Engine
 
 `vllm-mock-engine` is a small engine-side process for frontend stress testing. It

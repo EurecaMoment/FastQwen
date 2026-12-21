@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # MiniMax M3 specialized decode
 
 `--monokernel` on MI355X/gfx950 runs each sparse layer (3-59) as vLLM's input

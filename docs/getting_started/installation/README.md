@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # Installation
 
 vLLM supports the following hardware platforms:

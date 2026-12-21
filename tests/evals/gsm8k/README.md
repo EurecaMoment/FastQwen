@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # GSM8K Accuracy Evaluation
 
 This directory contains a replacement for the lm-eval-harness GSM8K evaluation, using an isolated GSM8K script and vLLM server for better performance and control.

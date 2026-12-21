@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # GPQA Evaluation using GPT-OSS
 
 This directory contains GPQA evaluation tests using the GPT-OSS evaluation package and vLLM server.

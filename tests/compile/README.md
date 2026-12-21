@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # compile test folder structure
 
 - `compile/test_*.py` : various unit tests meant for testing particular code path/features. Future tests are most likely added here. New test files added here will be included in CI automatically

@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # Scale-out EC connector e2e tests
 
 End-to-end tests for the disaggregated multimodal (encoder-cache) flow over

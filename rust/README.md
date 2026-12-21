@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # vllm-frontend-rs
 
 This is a Rust drop-in alternative frontend for vLLM. The current goal is to rebuild the northbound serving layer in Rust while still talking to the core Python vLLM engine process(es) via ZMQ over the existing engine boundary.

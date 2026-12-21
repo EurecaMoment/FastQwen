@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # Weight Transfer
 
 vLLM provides a pluggable weight transfer system for synchronizing model weights from a training process to the inference engine during reinforcement learning (RL) workflows. This is essential for RLHF, GRPO, and other online RL methods where the policy model is iteratively updated during training and the updated weights must be reflected in the inference engine for rollout generation.

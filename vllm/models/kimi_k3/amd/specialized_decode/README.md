@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # Kimi-K3 specialized decode (MI355X)
 
 An opt-in decode path for Kimi-K3 at TP8 on MI355X (gfx950), following RFC #60904.

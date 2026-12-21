@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # Perses Dashboards for vLLM Monitoring
 
 This directory contains Perses dashboard configurations designed to monitor vLLM

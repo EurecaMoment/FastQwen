@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # DeepSeek-V4-Pro mono decode layer (gfx950, FlyDSL)
 
 One fused decoder layer for vLLM's decode steps on MI355X: the attention seam,

@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # Setup OpenTelemetry POC
 
 > **Note:** The core OpenTelemetry packages (`opentelemetry-sdk`, `opentelemetry-api`, `opentelemetry-exporter-otlp`, `opentelemetry-semantic-conventions-ai`) are bundled with vLLM. Manual installation is not required.

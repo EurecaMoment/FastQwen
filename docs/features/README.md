@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # Features
 
 ## KV Cache Offloading
@@ -58,8 +60,8 @@ th:not(:first-child) {
 | beam-search | ✅ | ✅ | ✅ | [❌](https://github.com/vllm-project/vllm/issues/6137) | ✅ | ❌ | ✅ | ✅ | ✅ | ❔ | [❌](https://github.com/vllm-project/vllm/issues/7968) | ❔ | ✅ | ✅ | |
 | [prompt-embeds](prompt_embeds.md) | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ✅ | ❌ | ❔ | ❔ | ✅ | ❔ | ❔ | ✅ |
 
-\* Chunked prefill and prefix caching are only applicable to last-token or all pooling with causal attention.  
-<sup>^</sup> LoRA is only applicable to the language backbone of multimodal models.  
+\* Chunked prefill and prefix caching are only applicable to last-token or all pooling with causal attention.
+<sup>^</sup> LoRA is only applicable to the language backbone of multimodal models.
 
 ### Feature x Hardware
 

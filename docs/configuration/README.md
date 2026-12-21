@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # Configuration Options
 
 This section lists the most common options for running vLLM.

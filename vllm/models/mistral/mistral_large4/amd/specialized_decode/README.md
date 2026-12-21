@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # Mistral Large 4 specialized decode (MI350X / MI355X)
 
 An opt-in decode path for Mistral Large 4 at TP4 on gfx950, following

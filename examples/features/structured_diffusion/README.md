@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # Structured reads on DiffusionGemma
 
 A discrete diffusion model denoises a whole canvas per forward pass. If the

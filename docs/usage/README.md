@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # Using vLLM
 
 First, vLLM must be [installed](../getting_started/installation/README.md) for your chosen device in either a Python or Docker environment.

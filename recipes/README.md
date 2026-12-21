@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # vLLM model recipes
 
 This directory holds the deployment recipes for models served by vLLM, one

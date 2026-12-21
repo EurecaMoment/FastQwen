@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # Server Smoke Test
 
 Start a fresh headless `vllm` engine:

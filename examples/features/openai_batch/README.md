@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # Offline Inference with the OpenAI Batch file format
 
 ```{important}

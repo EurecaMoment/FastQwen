@@ -1,4 +1,6 @@
-# G3006 Qwen3.8-Flash-Next
+[Chinese translation](README_zh.md)
+
+# Qwen3.8-Flash-Next on four NVIDIA A100 GPUs
 
 `serve-qwen38-bf16-4gpu.sh` launches the local BF16 checkpoint on A100 GPUs 0-3.
 It keeps the full multimodal model and native 262,144-token context, enables
@@ -15,7 +17,7 @@ to stay within it. Override `VLLM_SPARSE_INDEXER_MAX_LOGITS_MB` to change this
 memory/performance tradeoff. This does not cap the number of images per prompt.
 
 The launcher installs `nvcc-compat.sh` under a user-owned CUDA overlay. On the
-current G3006 image, PyTorch/FlashInfer use CUDA 12.9 headers while the system
+validated CUDA 12.2 system image, PyTorch/FlashInfer use CUDA 12.9 headers while the system
 NVCC is 12.2; FlashInfer passes `--compress-mode=size`, which NVCC 12.2 does not
 recognize. The wrapper removes only this cubin compression-mode option and keeps
 the sampling kernels and all numerical compiler flags unchanged. Set

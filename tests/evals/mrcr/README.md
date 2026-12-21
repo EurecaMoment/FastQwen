@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # MRCR Long-Context Accuracy Evaluation
 
 Smoke test for long-context behavior using OpenAI's public [`openai/mrcr`](https://huggingface.co/datasets/openai/mrcr) dataset. The model sees a long chat with several near-duplicate "needles" and must reproduce a specific earlier assistant turn verbatim, prepended with a random anti-guessing string.

@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # DeepSeek DeepGEMM Kernels Benchmark
 
 This directory includes benchmarks between DeepSeek's DeepGEMM block fp8 kernels against vLLM's existing triton and CUTLASS-based kernels.

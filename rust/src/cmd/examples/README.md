@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # `vllm-rs` CLI Quick Start
 
 Start Qwen3 with one managed `vllm-rs serve` command from the repo root:

@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # Disaggregated Prefill V1
 
 This example contains scripts that demonstrate disaggregated prefill in the offline setting of vLLM.

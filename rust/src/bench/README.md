@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # vllm-bench
 
 High-performance Rust benchmark client for vLLM serving endpoints. A drop-in replacement for `vllm bench serve` with near-instant startup, parallel dataset generation, and a fraction of the memory overhead — and no Python at runtime.

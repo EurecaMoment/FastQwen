@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # Qwen2.5-Omni Offline Inference Examples
 
 This folder provides several example scripts on how to inference Qwen2.5-Omni offline.

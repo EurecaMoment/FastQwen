@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # Benchmark Suites
 
 vLLM provides comprehensive benchmarking tools for performance testing and evaluation.

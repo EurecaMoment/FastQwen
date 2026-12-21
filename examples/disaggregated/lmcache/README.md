@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # LMCache Examples
 
 This folder demonstrates how to use LMCache with vLLM v1 for KV cache

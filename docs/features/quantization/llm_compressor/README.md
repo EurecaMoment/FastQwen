@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # LLM Compressor
 
 [LLM Compressor](https://docs.vllm.ai/projects/llm-compressor/en/latest/) is a library for optimizing models for deployment with vLLM.

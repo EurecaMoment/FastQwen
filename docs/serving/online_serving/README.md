@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # Online Serving
 
 vLLM provides an HTTP server that is compatible with many interfaces!

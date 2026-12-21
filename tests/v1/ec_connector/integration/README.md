@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # EPD Correctness Test
 
 This test verifies that EPD (Encoder-Prefill-Decode) disaggregation produces identical outputs to a baseline single instance.

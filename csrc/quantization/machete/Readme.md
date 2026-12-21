@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # Machete (Mixed Precision Cutlass-Based GEMM)
 
 Machete is a spiritual successor to the Marlin kernel but optimized for Hopper architectures and based on Cutlass. Being based on Cutlass, new type pairs and epilogues are easier to add compared to Marlin.

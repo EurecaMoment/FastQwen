@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # Helm Charts
 
 This directory contains a Helm chart for deploying the vllm application. The chart includes configurations for deployment, autoscaling, resource management, and more.

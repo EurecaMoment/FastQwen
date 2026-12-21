@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # vLLM CLI Guide
 
 The vllm command-line tool is used to run and manage vLLM models. You can start by viewing the help message with:
@@ -59,10 +61,10 @@ vllm serve --help=max
     - `1M` = 1,048,576 (binary mebibyte)
     - `1g` / `1G` = 1 billion / 1 gibibyte
     - `1t` / `1T` = 1 trillion / 1 tebibyte
-    
+
     Decimal suffixes (`k`, `m`, `g`, `t`) also accept floating point: `25.6k` = 25,600.
     Binary suffixes (`K`, `M`, `G`, `T`) require integers: `32K` = 32,768.
-    
+
     Supported arguments include: `--max-model-len`, `--max-num-batched-tokens`, `--max-num-scheduled-tokens`, `--kv-cache-memory-bytes`, `--safetensors-prefetch-block-size`.
 
 See [vllm serve](./serve.md) for the full reference of all available arguments.

@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # Muse Spark decode monokernel (MI355X, FlyDSL)
 
 `--monokernel` for `MuseSparkForCausalLM` on MI355X: decoder layers 1-60 of

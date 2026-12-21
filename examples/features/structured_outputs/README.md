@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # Structured Outputs
 
 This script demonstrates various structured output capabilities of vLLM's OpenAI-compatible server.

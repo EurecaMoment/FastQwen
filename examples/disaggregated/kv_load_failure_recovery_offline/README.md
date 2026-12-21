@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # KV Load Failure Recovery Test
 
 This example builds upon the `example_connector` example in `examples/disaggregated`.

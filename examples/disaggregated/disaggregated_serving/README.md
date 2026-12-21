@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # Disaggregated Serving
 
 This example contains scripts that demonstrate the disaggregated serving features of vLLM.

@@ -1,3 +1,5 @@
+[Chinese translation](README_zh.md)
+
 # Examples
 
 vLLM's examples are organized into the following categories:
